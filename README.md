@@ -75,9 +75,3 @@ Ecommerce_Sales_Analysis/
 - Writing complex aggregation pipelines.
 - Performing sales and revenue analysis.
 - Extracting business insights from raw data.
-
-## Future Improvements
-- Develop an interactive sales dashboard.
-- Perform advanced customer segmentation.
-- Add sales forecasting using Machine Learning.
-- Automate data analysis and reporting.
